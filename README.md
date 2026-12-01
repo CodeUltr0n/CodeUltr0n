@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Typing Animation -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=0EA5E9&center=true&vCenter=true&random=false&width=700&lines=Hi+%F0%9F%91%8B%2C+I'm+Ketan+Chokkara;Full-Stack+Developer+and+AI+Engineer;Swiggy+Builders+Club+%F0%9F%9A%80+%7C+MCP+Orchestrator;AMD+Slingshot+2026+Finalist+%F0%9F%8F%86;RAG+%7C+Agentic+AI+%7C+LLM+Eval+%26+Gateways" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=0EA5E9&center=true&vCenter=true&random=false&width=700&lines=Hi+%F0%9F%91%8B%2C+I'm+Ketan+Chokkara;Full-Stack+Developer+and+AI+Engineer;Swiggy+Builders+Club+%F0%9F%9A%80+%7C+MCP+Orchestrator;AMD+Slingshot+2026+Finalist+%F0%9F%8F%86;Agentic+AI+%7C+Evaluation+%26+ML+Systems" alt="Typing SVG" />
 
 <br/>
 
@@ -50,15 +50,14 @@
 <!-- About Me -->
 ### 👨‍💻 About Me
 
-I'm a Full-Stack Developer & AI Engineer from India specializing in the **MERN Stack** and building intelligent systems. I work on **RAG pipelines**, **Agentic AI architectures**, and **LLM evaluation & gateways** — combining full-stack development with deep AI/ML expertise.
+I'm a final-year B.Tech Computer Science student, Full-Stack Developer, and AI Engineer from India building **Agentic AI systems**, **MCP orchestration layers**, **deterministic evaluation & safety harnesses**, and **end-to-end ML & web applications**.
 
-- 🏆 **Selected for Swiggy Builders Club** — building **MCP Orchestrator**, an orchestration layer for Model Context Protocol servers on the Swiggy platform · [▶ Watch Demo](https://youtu.be/8W6jmgECRfo) · [🚀 Try Live](https://swiggy-builders-club-ai-agent.onrender.com/)
-- 🏆 **AMD Slingshot 2026 Finalist** — Hyderabad, for an AI solution in Consumer Experience
-- 🔬 Built a **RAG Agentic AI System** and working on **LLM evaluation & gateways**
-- 🤝 Open to collaborating on **AI/ML & Full-Stack Projects**
-- ☁️ Exploring **DevOps** practices and cloud infrastructure
-- 📬 Reach me at **chokkaraketanrao@gmail.com**
-- 🌐 View my work at [Portfolio](https://ketan-chokkara-portfolio.vercel.app/)
+- 🏆 **Developer Partner — Swiggy Builders Club** — architecting an **MCP Orchestrator** in Python & FastAPI across commerce services with contextual routing, persistent state, and automated regression testing · [▶ Watch Demo](https://youtu.be/8W6jmgECRfo) · [🚀 Try Live](https://swiggy-builders-club-ai-agent.onrender.com/)
+- 🏆 **AMD Slingshot 2026 Finalist** — Hyderabad, for an AI-powered consumer experience platform
+- 🛡️ **Deterministic AI & Evaluation** — building evidence-gated agents, sandboxed JSON-RPC execution harnesses, feature-flag safety gates, and LLM evaluation pipelines
+- 📊 **Applied ML & Data Pipelines** — building reproducible classification, regression, clustering, anomaly detection, and exploratory data analysis workflows
+- 🌐 **Full-Stack & Cloud** — shipping production web apps and APIs with React, Next.js, TypeScript, Node.js, FastAPI, Docker, and AWS
+- 📬 Reach me at **chokkaraketanrao@gmail.com** · Explore more at [Portfolio](https://ketan-chokkara-portfolio.vercel.app/)
 
 ---
 
@@ -70,7 +69,7 @@ I'm a Full-Stack Developer & AI Engineer from India specializing in the **MERN S
     <td width="60" align="center"><img src="https://img.shields.io/static/v1?message=SWIGGY&logo=swiggy&label=&color=FC8019&logoColor=white&style=flat-square" alt="Swiggy" /></td>
     <td>
       <b>MCP Orchestrator</b> — Selected project for <a href="https://mcp.swiggy.com/builders/docs/">Swiggy Builders Club</a>.<br/>
-      An orchestration & routing layer for Model Context Protocol (MCP) servers — enabling agents to dynamically discover, compose, and call MCP tools across the Swiggy ecosystem (food ordering, Instamart, Dineout, Genie).<br/><br/>
+      A Python & FastAPI orchestration and routing layer for Model Context Protocol (MCP) workflows across Swiggy commerce services — featuring contextual routing, persistent state, graceful degradation, and regression test gates.<br/><br/>
       <a href="https://youtu.be/8W6jmgECRfo"><img src="https://img.shields.io/static/v1?message=Watch+Demo&logo=youtube&label=&color=FF0000&logoColor=white&style=for-the-badge" height="28" alt="YouTube Demo" /></a>
       &nbsp;
       <a href="https://swiggy-builders-club-ai-agent.onrender.com/"><img src="https://img.shields.io/static/v1?message=Try+Live+Product&logo=render&label=&color=46E3B7&logoColor=white&style=for-the-badge" height="28" alt="Live Product" /></a>
@@ -120,24 +119,23 @@ I'm a Full-Stack Developer & AI Engineer from India specializing in the **MERN S
 
 <div align="center">
 
-<!-- MCP Orchestrator — Swiggy Builders Club (pinned) -->
-<a href="https://github.com/CodeUltr0n/MCP-SERVER">
-  <img src="https://github-readme-stats-kappa-rosy.vercel.app/api/pin/?username=CodeUltr0n&repo=MCP-SERVER&theme=radical&hide_border=true" />
+<a href="https://github.com/CodeUltr0n/Swiggy-Builders-Club---Ai-agent-">
+  <img src="https://github-readme-stats-kappa-rosy.vercel.app/api/pin/?username=CodeUltr0n&repo=Swiggy-Builders-Club---Ai-agent-&theme=radical&hide_border=true" />
 </a>
-<a href="https://github.com/CodeUltr0n/Langchain-MCP">
-  <img src="https://github-readme-stats-kappa-rosy.vercel.app/api/pin/?username=CodeUltr0n&repo=Langchain-MCP&theme=radical&hide_border=true" />
+<a href="https://github.com/CodeUltr0n/RelayDesk">
+  <img src="https://github-readme-stats-kappa-rosy.vercel.app/api/pin/?username=CodeUltr0n&repo=RelayDesk&theme=radical&hide_border=true" />
 </a>
-<a href="https://github.com/CodeUltr0n/LangGraph-Ai-Agent">
-  <img src="https://github-readme-stats-kappa-rosy.vercel.app/api/pin/?username=CodeUltr0n&repo=LangGraph-Ai-Agent&theme=radical&hide_border=true" />
+<a href="https://github.com/CodeUltr0n/FlagIQ">
+  <img src="https://github-readme-stats-kappa-rosy.vercel.app/api/pin/?username=CodeUltr0n&repo=FlagIQ&theme=radical&hide_border=true" />
 </a>
-<a href="https://github.com/CodeUltr0n/LangChain-ai-agent">
-  <img src="https://github-readme-stats-kappa-rosy.vercel.app/api/pin/?username=CodeUltr0n&repo=LangChain-ai-agent&theme=radical&hide_border=true" />
+<a href="https://github.com/CodeUltr0n/loan-approval-prediction">
+  <img src="https://github-readme-stats-kappa-rosy.vercel.app/api/pin/?username=CodeUltr0n&repo=loan-approval-prediction&theme=radical&hide_border=true" />
 </a>
-<a href="https://github.com/CodeUltr0n/Guardrails">
-  <img src="https://github-readme-stats-kappa-rosy.vercel.app/api/pin/?username=CodeUltr0n&repo=Guardrails&theme=radical&hide_border=true" />
+<a href="https://github.com/CodeUltr0n/employee-turnover-prediction">
+  <img src="https://github-readme-stats-kappa-rosy.vercel.app/api/pin/?username=CodeUltr0n&repo=employee-turnover-prediction&theme=radical&hide_border=true" />
 </a>
-<a href="https://github.com/CodeUltr0n/LLM-products">
-  <img src="https://github-readme-stats-kappa-rosy.vercel.app/api/pin/?username=CodeUltr0n&repo=LLM-products&theme=radical&hide_border=true" />
+<a href="https://github.com/CodeUltr0n/global-air-quality-eda">
+  <img src="https://github-readme-stats-kappa-rosy.vercel.app/api/pin/?username=CodeUltr0n&repo=global-air-quality-eda&theme=radical&hide_border=true" />
 </a>
 
 </div>
@@ -147,12 +145,12 @@ I'm a Full-Stack Developer & AI Engineer from India specializing in the **MERN S
 
 | Project | Description |
 |---|---|
-| [**MCP-SERVER**](https://github.com/CodeUltr0n/MCP-SERVER) | Model Context Protocol server implementation — exposes tools/resources to LLM agents via the MCP spec. Foundation for the Swiggy Builders Club MCP Orchestrator work. |
-| [**Langchain-MCP**](https://github.com/CodeUltr0n/Langchain-MCP) | LangChain ↔ MCP integration — lets LangChain agents discover and call any MCP-exposed tool seamlessly. |
-| [**LangGraph-Ai-Agent**](https://github.com/CodeUltr0n/LangGraph-Ai-Agent) | Stateful, graph-based agentic AI workflows built with LangGraph — multi-step reasoning, branching, and human-in-the-loop. |
-| [**LangChain-ai-agent**](https://github.com/CodeUltr0n/LangChain-ai-agent) | ReAct-style AI agent built on LangChain — tool use, retrieval, and chain-of-thought orchestration. |
-| [**Guardrails**](https://github.com/CodeUltr0n/Guardrails) | Output validation & safety guardrails for LLM responses — schema enforcement, content filtering, and policy checks. |
-| [**LLM-products**](https://github.com/CodeUltr0n/LLM-products) | Collection of LLM-powered product features — RAG, summarization, and conversational UI patterns ready to ship. |
+| [**Swiggy-Builders-Club---Ai-agent-**](https://github.com/CodeUltr0n/Swiggy-Builders-Club---Ai-agent-) | Python/FastAPI MCP orchestration layer integrating Swiggy commerce workflows with contextual routing, persistent state, graceful degradation, and a 6/6 regression test gate. |
+| [**RelayDesk**](https://github.com/CodeUltr0n/RelayDesk) | Evidence-gated Python & MCP support triage agent with sandboxed JSON-RPC execution and a 27-test `pytest` suite achieving 100% escalation precision and recall on held-out cases. |
+| [**FlagIQ**](https://github.com/CodeUltr0n/FlagIQ) | Python feature-flag safety harness and audit-logging gate for automated issue-triage workflows. |
+| [**loan-approval-prediction**](https://github.com/CodeUltr0n/loan-approval-prediction) | Leak-free credit-risk classification pipeline on 950 labeled records using `ColumnTransformer` and `RandomForest` (93.68% accuracy, 0.9000 F1, 0.9820 ROC-AUC). |
+| [**employee-turnover-prediction**](https://github.com/CodeUltr0n/employee-turnover-prediction) | Attrition classification and feature-importance pipeline across 1,350 employee records using regularized models and tuned Random Forest (0.9434 F1, 0.9898 ROC-AUC). |
+| [**global-air-quality-eda**](https://github.com/CodeUltr0n/global-air-quality-eda) | Exploratory data analysis and automated pipeline across 18,000 hourly air quality readings in 50 cities examining AQI drivers, diurnal cycles, and pollutant correlations. |
 
 </details>
 
@@ -187,15 +185,15 @@ I'm a Full-Stack Developer & AI Engineer from India specializing in the **MERN S
 ### 🏆 Achievements
 
 - 🥇 **Swiggy Builders Club — Selected** (2026)
-  Approved to build **MCP Orchestrator** on Swiggy's MCP platform. Building live at [mcp.swiggy.com/builders](https://mcp.swiggy.com/builders/docs/).
+  Selected to build an **MCP Orchestrator** on Swiggy's MCP platform.
   [▶ Watch Demo](https://youtu.be/8W6jmgECRfo) · [🚀 Try Live Product](https://swiggy-builders-club-ai-agent.onrender.com/)
 
 - 🥈 **AMD Slingshot 2026 — Finalist** (Hyderabad)
-  Built an AI solution for **AI in Consumer Experience**; selected as a finalist among teams nationwide.
+  Selected as a finalist for an AI-powered consumer experience platform.
 
-- 🤖 **RAG Agentic AI System** — designed and shipped a retrieval-augmented agentic pipeline with multi-tool orchestration.
+- 🛡️ **Deterministic AI & Evaluation Systems** — built evidence-gated triage agents, sandboxed execution harnesses, feature-flag safety gates, and LLM evaluation/gateway tooling.
 
-- 🧠 **LLM Evaluation & Gateways** — building evaluation harnesses and inference gateways for safe, observable, and production-grade LLM deployments.
+- 📈 **End-to-End ML & Data Engineering** — shipped leak-free supervised and unsupervised ML pipelines across credit risk, attrition, anomaly detection, housing valuation, customer segmentation, and global air quality data.
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0EA5E9&height=120&section=footer" width="100%" />
